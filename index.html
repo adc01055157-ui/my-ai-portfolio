@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>潘柔嫻｜AI LINE 貼圖作品暨心得</title>
+<meta name="description" content="潘柔嫻的 AI LINE 貼圖作品與創作心得：四組貼圖展間，以及從創作初心、歷程、成長到分享的故事。">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wall:#F2DACE; --wall2:#EBCBC3; --ink:#3D0821; --soft:#7C0E44; --navy:#7C0E44; --accent:#7C0E44; --on-accent:#F2DACE;
+  --tile:#FFF9F6; --line:#D49A9A; --plaque:#7C0E44; --on-plaque:#F2DACE; --focus:#1A3FBF; --mid:#AA5E7A;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Heiti TC",system-ui,sans-serif;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU","Noto Serif CJK TC",serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--wall:#2B0517; --wall2:#3A0A22; --ink:#F2DACE; --soft:#D49A9A; --navy:#AA5E7A; --accent:#D49A9A; --on-accent:#2B0517;
+    --tile:#FFF4EE; --line:#6B2A47; --plaque:#7C0E44; --on-plaque:#F2DACE; --focus:#9DB8FF; --mid:#AA5E7A;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--wall);color:var(--ink);font:400 20px/1.9 var(--sans);-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:4px solid var(--focus);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:var(--on-accent);padding:14px 20px;z-index:100;border-radius:8px}
+.skip:focus{left:8px}
+section,header.hero{scroll-margin-top:16px}
+.wrap{max-width:1040px;margin:0 auto;padding:72px 22px}
+h1,h2,h3{font-family:var(--serif);line-height:1.4;margin:0}
+h2{font-size:clamp(28px,5.5vw,40px);margin-bottom:8px}
+h3{font-size:24px;margin:36px 0 8px}
+p{margin:0 0 1.1em;max-width:36em}
+.alt{background:var(--wall2)}
+
+/* menu */
+.menu-btn{position:fixed;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));z-index:50;min-width:56px;height:56px;padding:0 18px;border:2px solid var(--ink);border-radius:28px;background:var(--wall);color:var(--ink);font:700 18px var(--sans);display:flex;align-items:center;gap:10px;cursor:pointer}
+.menu-btn .bars{width:22px;height:16px;background:linear-gradient(var(--ink) 0 0) 0 0/100% 3px no-repeat,linear-gradient(var(--ink) 0 0) 0 50%/100% 3px no-repeat,linear-gradient(var(--ink) 0 0) 0 100%/100% 3px no-repeat}
+.drawer{position:fixed;inset:0;z-index:60;visibility:hidden}
+.drawer.open{visibility:visible}
+.drawer .back{position:absolute;inset:0;background:rgba(0,0,0,.5);opacity:0;transition:opacity .3s}
+.drawer .panel{position:absolute;top:0;right:0;bottom:0;width:min(340px,88vw);background:var(--wall);border-left:2px solid var(--line);padding:max(16px,env(safe-area-inset-top)) 18px 24px;overflow-y:auto;transform:translateX(100%);transition:transform .3s}
+.drawer.open .back{opacity:1}.drawer.open .panel{transform:none}
+.drawer .close{display:block;margin:0 0 12px auto;min-height:56px;padding:0 22px;border:2px solid var(--ink);border-radius:28px;background:transparent;color:var(--ink);font:700 18px var(--sans);cursor:pointer}
+.drawer a{display:flex;align-items:center;min-height:60px;padding:0 14px;color:var(--ink);text-decoration:none;font-weight:500;border-bottom:1px solid var(--line)}
+.drawer a:hover,.drawer a[aria-current="true"]{background:var(--wall2);color:var(--accent);font-weight:700}
+.drawer .grp{font-size:16px;color:var(--soft);margin:18px 14px 2px}
+
+/* hero */
+.hero{min-height:100svh;display:grid;align-content:center;justify-items:center;text-align:center;padding:96px 22px 64px;gap:12px}
+.hero .frame{width:min(78vw,380px);aspect-ratio:1;background:var(--tile);border:10px solid var(--navy);outline:3px solid var(--mid);outline-offset:6px;display:grid;place-items:center;margin-bottom:20px}
+.hero .frame img{width:94%}
+.hero h1{font-size:clamp(40px,10vw,68px);letter-spacing:.06em}
+.hero .sub{color:var(--soft);margin:0}
+.hero blockquote{margin:22px auto 8px;max-width:20em;font:700 clamp(24px,5.4vw,34px)/1.7 var(--serif);color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border-radius:28px;background:var(--accent);color:var(--on-accent);font:700 20px var(--sans);text-decoration:none;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+
+/* plaque */
+.plaque{background:var(--plaque);color:var(--on-plaque);padding:22px 26px;border-radius:4px;margin:8px 0 28px;max-width:36em}
+.plaque p{margin:0}
+.plaque .by{font-size:18px;opacity:.9}
+.quote{font:600 clamp(22px,4.6vw,30px)/1.8 var(--serif)}
+
+/* gallery */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:26px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr);gap:22px}}
+.card{margin:0}
+.card button{display:block;width:100%;aspect-ratio:1;padding:10px;background:var(--tile);border:3px solid var(--line);border-radius:4px;cursor:pointer;box-shadow:0 0 0 0 var(--accent);transition:border-color .2s}
+.card button:hover{border-color:var(--mid)}
+.card img{width:100%;height:100%;object-fit:contain}
+.card figcaption{font-size:18px;line-height:1.5;color:var(--soft);padding-top:8px;text-align:center}
+.show{max-width:420px;margin:24px 0}
+.show button{cursor:default}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:80;background:rgba(10,10,12,.92);display:none;grid-template-rows:1fr auto;padding:12px}
+.lb.open{display:grid}
+.lb .stage{display:grid;place-items:center;min-height:0}
+.lb .stage div{background:var(--tile);border-radius:6px;padding:14px;max-width:min(92vw,560px);width:100%}
+.lb img{width:100%;max-height:60vh;object-fit:contain}
+.lb .bar{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;padding:14px 0 max(14px,env(safe-area-inset-bottom))}
+.lb .cap{flex-basis:100%;text-align:center;color:#fff;font-size:20px}
+.lb .btn{background:#fff;color:#111;min-width:110px}
+
+hr.sep{border:0;border-top:1px solid var(--line);margin:40px 0}
+footer{padding:48px 22px 64px;text-align:center;color:var(--soft);font-size:18px}
+.reveal{opacity:1}
+@media (prefers-reduced-motion:no-preference){
+  .hero .frame{animation:rise .9s ease both}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer"><span class="bars" aria-hidden="true"></span>選單</button>
+<div class="drawer" id="drawer"><div class="back" id="back"></div>
+  <nav class="panel" aria-label="全站選單"><button class="close" id="closeBtn">關閉選單</button><div id="navList"></div></nav></div>
+
+<header class="hero" id="top">
+  <div class="frame"><img src="assets/01.png" alt="捲髮女孩開心大笑，手拿彩帶拉炮，彩色紙屑飄散"></div>
+  <p class="sub">AI LINE 貼圖作品暨心得</p>
+  <h1>潘柔嫻</h1>
+  <blockquote id="heroQuote"></blockquote>
+  <a class="btn" href="#preface">開始參觀</a>
+</header>
+
+<main id="main"></main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="貼圖放大檢視">
+  <div class="stage"><div><img id="lbImg" src="" alt=""></div></div>
+  <div class="bar"><p class="cap" id="lbCap"></p>
+    <button class="btn" id="lbPrev">上一張</button><button class="btn" id="lbNext">下一張</button><button class="btn" id="lbClose">關閉</button></div>
+</div>
+<footer>潘柔嫻｜AI LINE 貼圖作品暨心得</footer>
+
+<script>
+/* ===== 資料區：新增作品只要在 ROOMS 加一筆 [檔名, 說明] ===== */
+const A="assets/";
+const PROFILE={name:"潘柔嫻",intro:"之前從事房仲業，現在為資安系統業務助理"};
+const TOPIC="主題：這次 AI LINE 貼圖創作，帶給自己最大的收穫是什麼？";
+const FULL="雖然自己在之前就已學會了靜態貼圖的製作，不過在這次透過AI LINE 貼圖創作，特別是在全螢幕動態貼的完成讓我無比的開心，也感受到人唯有不斷的超越自己才能獲得進步。";
+const HERO_QUOTE="…人唯有不斷的超越自己才能獲得進步。";
+const STORY={
+ why:{h:"01｜WHY — 創作初心",p:["當時想要做屬於自己的貼圖最主要是想要有一個別人沒有且專屬我個人的貼圖，貼圖中所建的文字都是屬於日常的問候用語，主要用於與我事業上相關的客戶及夥伴生活上有趣的互動。"]},
+ how:{h:"02｜HOW — 創作歷程",p:["當要做一份主題貼圖時，往往我都是困在在最初發想的階段，因為我自覺是個沒什麼創造力、想像力的人。所以在定主題及內容時常會觀摩line線上販售的貼圖來輔助我的這部分的弱項","從靜態貼圖、動態貼圖到全螢幕貼圖的創作過程其實蠻順暢的，主因是老師所提供的創作網站已非常完整，容錯率很低，基本上只要按照老師所指導的邏輯及操作方式，成功率極高。"],
+   show:"成果展示： 以下分享的貼圖是一張”恭喜”的動態貼圖，因為這是用自己的照片所生成且這個”恭喜”是我工作上很常用的祝賀詞。"},
+ growth:{h:"03｜GROWTH — 學習與成長",p:["從靜態貼圖，動態貼圖，到全螢幕貼圖一路上從反覆的練習操作到完成作品，明顯感受到自己一直在成長。勇於親自操作反覆試錯才能發現自己認知及理解度上的盲點進而加以改善，提升自我。"]},
+ story:{h:"04｜STORY — 分享與感動",p:["當我完成了一系列的貼圖完成後，第一件事就是分享給一個教我製作靜態貼圖的朋友，看到朋友驚訝、羨慕及對我貼圖的肯定，這一切讓我十分開心也相當 有成就感。","我也把貼圖贈送給幾位家人及朋友，在line上聊天互動時常會看到對方使用我的貼圖做回應，心裡總是滿滿的感動和開心"]}
+};
+const GONG={f:"01_1.png",alt:"「恭喜」：捲髮女孩開心大笑，手拿彩帶拉炮，彩色紙屑飄散",cap:"恭喜"};
+const ROOMS=[
+ {id:"room1",t:"展間一：捲髮女孩",d:"無字的大張貼圖，共 7 張，另有「恭喜」在創作歷程中展出。",items:[
+  ["02.png","捧著生日蛋糕"],["03.png","握拳歡呼"],["04.png","雙手合十"],["05.png","戴著聖誕帽揮手"],["06.png","抱著金元寶"],["07.png","抱著紅愛心"],["08.png","睜大眼睛、表情疑惑"]]},
+ {id:"room2",t:"展間二：西裝老虎",d:"戴眼鏡、穿西裝的老虎，共 7 張。",items:[
+  ["05_567684.png","暈眩"],["06_1.png","搔搔頭"],["07_9b5ba7.png","歪頭思考"],["08_1.png","笑到流淚"],["09_1.png","比讚"],["10.png","抱著愛心"],["11_1.png","打瞌睡"]]},
+ {id:"room3",t:"展間三：職場女性",d:"盤髮、穿背心的女孩，搭配黑色大字，共 10 張。",items:[
+  ["00_封面_1.png","嗨嗨"],["02_1.png","好累"],["03_1.png","喝杯茶"],["04_1.png","您好"],["05_1.png","想一下"],["07_1.png","再見"],["09.png","來不及了！"],["11.png","糗了"],["13.png","愛你"],["14.png","謝謝"]]},
+ {id:"room4",t:"展間四：北鼻系列",d:"彩色大字加上捲髮女孩，共 9 張。",items:[
+  ["02_32cde6.png","北鼻晚安"],["07_9e4b9d.png","北鼻你在哪裡"],["08_8e57c3.png","北鼻最棒"],["09_1cb499.png","哭哭"],["10_1.png","謝謝北鼻"],["11_6ba7fc.png","北鼻拜託"],["12.png","北鼻窩愛你"],["13_1.png","可愛的北鼻"],["16.png","需要哄哄"]]}
+];
+const NAV=[["top","入口"],["preface","展覽序言"],["room1","展間一：捲髮女孩"],["room2","展間二：西裝老虎"],["room3","展間三：職場女性"],["room4","展間四：北鼻系列"],["backstage","幕後：歷程與成長"],["echo","觀眾回響"],["exit","出口：最大的收穫"]];
+
+/* ===== 繪製 ===== */
+const $=s=>document.querySelector(s);
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const src=f=>encodeURI(A+f);
+const paras=a=>a.map(t=>`<p>${esc(t)}</p>`).join("");
+$("#heroQuote").textContent="「"+HERO_QUOTE+"」";
+let h=`<section id="preface" class="wrap"><h2>展覽序言</h2>
+ <div class="plaque"><p class="by">${esc(PROFILE.name)}</p><p>${esc(PROFILE.intro)}</p></div>
+ <h3>${esc(STORY.why.h)}</h3>${paras(STORY.why.p)}</section>`;
+const ALL=[];
+ROOMS.forEach((r,i)=>{
+  const list=r.items.map(([f,c])=>{const alt=r.id==="room3"?`${c}：盤髮女孩的貼圖，黑色大字寫著「${c.replace(/[！]/g,"")}」`:r.id==="room4"?`${c}：捲髮女孩的貼圖，大字寫著「${c}」`:`${r.t.split("：")[1]}${c}`;const o={f,alt,cap:c};ALL.push(o);return o});
+  r._l=list;
+  h+=`<section id="${r.id}" class="${i%2?"":"alt"}"><div class="wrap"><h2>${esc(r.t)}</h2><p>${esc(r.d)}</p><div class="grid">`+
+   list.map((o,k)=>`<figure class="card"><button type="button" data-r="${i}" data-k="${k}" aria-label="放大檢視：${esc(o.cap)}"><img src="${src(o.f)}" alt="${esc(o.alt)}" loading="lazy"></button><figcaption>${esc(o.cap)}</figcaption></figure>`).join("")+`</div></div></section>`;
+});
+h+=`<section id="backstage" class="wrap"><h2>幕後：歷程與成長</h2>
+ <h3>${esc(STORY.how.h)}</h3>${paras(STORY.how.p)}<p>${esc(STORY.how.show)}</p>
+ <figure class="card show"><button type="button" id="gongBtn" aria-label="放大檢視：恭喜"><img src="${src(GONG.f)}" alt="${esc(GONG.alt)}"></button><figcaption>${esc(GONG.cap)}</figcaption></figure>
+ <hr class="sep"><h3>${esc(STORY.growth.h)}</h3>${paras(STORY.growth.p)}</section>
+ <section id="echo" class="alt"><div class="wrap"><h2>觀眾回響</h2><h3>${esc(STORY.story.h)}</h3>${paras(STORY.story.p)}</div></section>
+ <section id="exit" class="wrap"><h2>出口：最大的收穫</h2><p>${esc(TOPIC)}</p>
+ <div class="plaque"><p class="quote">${esc(FULL)}</p></div><a class="btn" href="#top">回到入口</a></section>`;
+$("#main").innerHTML=h;
+
+/* 選單 */
+$("#navList").innerHTML=NAV.map(([id,t])=>`<a href="#${id}">${esc(t)}</a>`).join("");
+const dr=$("#drawer"),mb=$("#menuBtn");
+const setMenu=o=>{dr.classList.toggle("open",o);mb.setAttribute("aria-expanded",o);if(o)$("#closeBtn").focus();else mb.focus()};
+mb.onclick=()=>setMenu(true);$("#closeBtn").onclick=()=>setMenu(false);$("#back").onclick=()=>setMenu(false);
+$("#navList").onclick=e=>{if(e.target.closest("a"))dr.classList.remove("open"),mb.setAttribute("aria-expanded",false)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll("#navList a").forEach(a=>a.setAttribute("aria-current",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
+NAV.forEach(([id])=>{const el=document.getElementById(id);el&&io.observe(el)});
+
+/* 放大檢視 */
+const lb=$("#lb");let cur=[],ci=0,last=null;
+function show(){const o=cur[ci];$("#lbImg").src=src(o.f);$("#lbImg").alt=o.alt;$("#lbCap").textContent=o.cap;const m=cur.length>1;$("#lbPrev").hidden=$("#lbNext").hidden=!m}
+function openLB(list,i){cur=list;ci=i;last=document.activeElement;show();lb.classList.add("open");$("#lbClose").focus()}
+function closeLB(){lb.classList.remove("open");last&&last.focus()}
+const step=d=>{if(cur.length>1){ci=(ci+d+cur.length)%cur.length;show()}};
+$("#main").addEventListener("click",e=>{const b=e.target.closest("button[data-r]");if(b)openLB(ROOMS[b.dataset.r]._l,+b.dataset.k)});
+$("#gongBtn").onclick=()=>openLB([GONG],0);
+$("#lbPrev").onclick=()=>step(-1);$("#lbNext").onclick=()=>step(1);$("#lbClose").onclick=closeLB;
+lb.addEventListener("click",e=>{if(e.target===lb||e.target.classList.contains("stage"))closeLB()});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"){lb.classList.contains("open")?closeLB():dr.classList.contains("open")&&setMenu(false)}
+  if(lb.classList.contains("open")){if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)}
+});
+</script>
+</body>
+</html>
